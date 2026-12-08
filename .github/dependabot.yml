@@ -1,0 +1,25 @@
+version: 2
+updates:
+  - package-ecosystem: "terraform"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    reviewers:
+      - "AIRCLOUD-PL"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    reviewers:
+      - "AIRCLOUD-PL"
+
+  # Only add this back if the module actually has a test/ directory with a
+  # Go module in it (Terratest) - a gomod entry pointed at a nonexistent
+  # /test directory fails every week with "no go.mod files found".
+  # - package-ecosystem: "gomod"
+  #   directory: "/test"
+  #   schedule:
+  #     interval: "weekly"
+  #   reviewers:
+  #     - "AIRCLOUD-PL"
